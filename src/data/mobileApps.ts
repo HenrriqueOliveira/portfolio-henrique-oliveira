@@ -244,6 +244,218 @@ export const MOBILE_APPS: MobileAppItem[] = [
       },
     ],
   },
+  {
+    id: 'app-casa-ilimitada-mobile',
+    name: 'Casa Ilimitada IBB — App Pastoral',
+    category: 'App Mobile · PWA · Firebase',
+    platformLabel: 'iOS · Android · PWA Instalável',
+    installNote: 'App mobile de gestão de células, mapa territorial e copiloto IA no celular',
+    screenBadge: 'GESTÃO DE CÉLULAS · PWA',
+    shortDescription:
+      'Aplicativo PWA mobile para líderes acompanharem as 13 Casas Pioneiras, registrarem reuniões ao vivo, consultarem o mapa territorial e gerarem convites direto no iPhone.',
+    description:
+      'Versão mobile instalável do Casa Ilimitada IBB, criada com React 19, TypeScript, Firebase/Firestore e Google Maps para que líderes e pastores gerenciem células, presença, trilha de discipulado e mural oficial na palma da mão.',
+    objective:
+      'Colocar toda a gestão de células e acompanhamento de pessoas no bolso dos líderes com interface mobile ágil e sincronização em nuvem.',
+    problemSolved:
+      'Permitir o lançamento de relatórios de reunião, convites e consultas territoriais durante os encontros presenciais pelo celular.',
+    solution:
+      'Interface mobile-first com navegação inferior em 5 abas (Dashboard, Casas, Pessoas, Mapa, Mais), Firebase/Firestore e Copiloto Pastoral com IA.',
+    contribution:
+      'Arquitetura mobile PWA, navegação por abas inferiores, modais de reunião ao vivo/discipulado e persistência Firestore.',
+    features: [
+      'Navegação mobile em 5 abas: Dashboard, Casas, Pessoas, Mapa e Mais',
+      'Registro de Reunião ao Vivo, Cartão de Decisão e Convites compartilháveis',
+      'Copiloto Pastoral com IA e acompanhamento das 13 Casas Pioneiras',
+      'Instalável como PWA no celular com sincronização em nuvem Firebase',
+    ],
+    technologies: ['React 19', 'TypeScript', 'PWA', 'Firebase', 'Google Maps', 'Gemini AI'],
+    mainImage: '/projects/previews/casa-ilimitada-mobile.webp',
+    pagePreviewImage: '/projects/previews/casa-ilimitada-mobile.webp',
+    deviceType: 'mobile',
+    imageFit: 'cover',
+    gallery: [
+      {
+        src: '/projects/previews/casa-ilimitada-mobile.webp',
+        caption: 'Casa Ilimitada IBB — App Mobile no iPhone 18',
+      },
+      {
+        src: '/projects/previews/casa-ilimitada-page.webp',
+        caption: 'Casa Ilimitada IBB — Painel Desktop',
+      },
+    ],
+    liveUrl: '/demos/casa-ilimitada/index.html',
+    allowIframe: true,
+    githubUrl: null,
+    model3dUrl: null,
+    images360: [],
+    status: 'Demo Ao Vivo',
+    previewVariant: 'dashboard',
+    explodedLayers: [
+      {
+        id: 'app-casa-shell',
+        label: 'Shell Mobile PWA',
+        category: 'Navegador',
+        summary: 'Container mobile instalável na tela inicial com suporte a temas Claro/Escuro.',
+        techNote: 'Vite PWA · Mobile Viewport',
+        zIndexOffset: 0,
+      },
+      {
+        id: 'app-casa-header',
+        label: 'Cabeçalho IBB & Emblema',
+        category: 'Cabeçalho',
+        summary: 'Identidade institucional Casa Ilimitada e indicadores rápidos de status.',
+        techNote: 'Emblem SVG · Cloud Sync',
+        zIndexOffset: 1,
+      },
+      {
+        id: 'app-casa-nav',
+        label: 'Barra Inferior de 5 Abas',
+        category: 'Menu',
+        summary: 'Troca rápida por polegar entre Dashboard, Casas, Pessoas, Mapa e Mais.',
+        techNote: 'Bottom Tab Bar · Touch UX',
+        zIndexOffset: 2,
+      },
+      {
+        id: 'app-casa-sections',
+        label: 'Painel Pastoral & Mapa',
+        category: 'Seções',
+        summary: 'Resumo das 13 Casas Pioneiras e mapa territorial otimizado para tela vertical.',
+        techNote: 'DashboardTab · MapaTab',
+        zIndexOffset: 3,
+      },
+      {
+        id: 'app-casa-cards',
+        label: 'Cards de Células & Mural',
+        category: 'Cards',
+        summary: 'Acompanhamento de grupos, avisos oficiais e status de discipulado.',
+        techNote: 'OfficialMural · CasasTab',
+        zIndexOffset: 4,
+      },
+      {
+        id: 'app-casa-modals',
+        label: 'Modais Ao Vivo & Copiloto IA',
+        category: 'Componentes',
+        summary: 'Reunião ao vivo, metas com IA, convites e trilha de discipulado.',
+        techNote: 'PastoralAICopilot · Firestore',
+        zIndexOffset: 5,
+      },
+      {
+        id: 'app-casa-cta',
+        label: 'Ações Rápidas & Convites',
+        category: 'Elementos de interface',
+        summary: 'Botões de registro rápido, convites e geração de comprovantes em PDF.',
+        techNote: 'Touch Targets · jsPDF',
+        zIndexOffset: 6,
+      },
+    ],
+  },
+  {
+    id: 'app-atmosia-mobile',
+    name: 'Atmosia Mobile — Clima & Alertas IA',
+    category: 'App Mobile · Meteorologia · IA',
+    platformLabel: 'iOS · Android · Mobile Companion',
+    installNote: 'Interface mobile dedicada com geolocalização, previsão e alertas de risco',
+    screenBadge: 'SENTINEL · CLIMA EM TEMPO REAL',
+    shortDescription:
+      'Aplicativo mobile de monitoramento climático em tempo real com previsão horária/semanal, índices atmosféricos, geolocalização e centro de alertas de riscos naturais com IA.',
+    description:
+      'Interface companion mobile do Atmosia Climate Sentinel, projetada especificamente para smartphones (`components/mobile`) com leitura rápida de temperatura, alertas de tempestade/risco e previsões detalhadas em qualquer lugar.',
+    objective:
+      'Oferecer no celular um sentinela climático rápido e intuitivo para consulta de previsões e alertas preventivos.',
+    problemSolved:
+      'Condensar dados meteorológicos complexos e alertas críticos em uma tela vertical de leitura imediata no smartphone.',
+    solution:
+      'Suite mobile dedicada em React 19 + TypeScript + Tailwind CSS, integrada à Geolocation API e inteligência climática preditiva via Gemini API.',
+    contribution:
+      'Desenvolvimento da interface mobile dedicada, cartões de telemetria atmosférica e centro de alertas climáticos.',
+    features: [
+      'Interface mobile dedicada com leitura instantânea de temperatura e condições',
+      'Alertas de riscos naturais e recomendações preventivas com IA',
+      'Previsão horária, semanal e índices (umidade, vento, UV e pressão)',
+      'Detecção automática por geolocalização para o clima local',
+    ],
+    technologies: ['React 19', 'TypeScript', 'Tailwind CSS', 'Geolocation API', 'Gemini AI'],
+    mainImage: '/projects/previews/atmosia-mobile.webp',
+    pagePreviewImage: '/projects/previews/atmosia-mobile.webp',
+    deviceType: 'mobile',
+    imageFit: 'cover',
+    gallery: [
+      {
+        src: '/projects/previews/atmosia-mobile.webp',
+        caption: 'Atmosia Mobile — Tela no iPhone 18 Pro',
+      },
+      {
+        src: '/projects/previews/atmosia-page.webp',
+        caption: 'Atmosia Sentinel — Console Desktop',
+      },
+    ],
+    liveUrl: '/demos/atmosia/index.html',
+    allowIframe: true,
+    githubUrl: null,
+    model3dUrl: null,
+    images360: [],
+    status: 'Demo Ao Vivo',
+    previewVariant: 'dashboard',
+    explodedLayers: [
+      {
+        id: 'app-atmosia-shell',
+        label: 'Shell Mobile Atmosia',
+        category: 'Navegador',
+        summary: 'Layout vertical dedicado para consulta climática rápida no smartphone.',
+        techNote: 'Mobile Suite · React 19',
+        zIndexOffset: 0,
+      },
+      {
+        id: 'app-atmosia-header',
+        label: 'Status Sentinel & Cidade',
+        category: 'Cabeçalho',
+        summary: 'Cabeçalho compacto com localização ativa e indicador de monitoramento.',
+        techNote: 'Geolocation Header',
+        zIndexOffset: 1,
+      },
+      {
+        id: 'app-atmosia-nav',
+        label: 'Abas de Clima & Alertas',
+        category: 'Menu',
+        summary: 'Alternância rápida entre telemetria atual, previsão e alertas de risco.',
+        techNote: 'Mobile Navigation',
+        zIndexOffset: 2,
+      },
+      {
+        id: 'app-atmosia-hero',
+        label: 'Leitura Principal de Temperatura',
+        category: 'Seções',
+        summary: 'Destaque térmico, condição atmosférica atual e sensação térmica.',
+        techNote: 'Hero Weather Display',
+        zIndexOffset: 3,
+      },
+      {
+        id: 'app-atmosia-cards',
+        label: 'Cards de Vento, UV & Umidade',
+        category: 'Cards',
+        summary: 'Grade mobile compacta com métricas essenciais de telemetria atmosférica.',
+        techNote: 'Atmospheric Metric Cards',
+        zIndexOffset: 4,
+      },
+      {
+        id: 'app-atmosia-ai',
+        label: 'Centro de Alertas & IA',
+        category: 'Componentes',
+        summary: 'Avisos preventivos e análise inteligente de riscos naturais.',
+        techNote: 'Gemini AI · Alert Engine',
+        zIndexOffset: 5,
+      },
+      {
+        id: 'app-atmosia-cta',
+        label: 'Controles de Alerta & Local',
+        category: 'Elementos de interface',
+        summary: 'Botões de atualização de GPS, alertas visuais e troca de cidade.',
+        techNote: 'High-Contrast Mobile UI',
+        zIndexOffset: 6,
+      },
+    ],
+  },
 ];
 
 export const MOBILE_APPS_EN: MobileAppItem[] = [
@@ -332,6 +544,78 @@ export const MOBILE_APPS_EN: MobileAppItem[] = [
       {
         src: '/projects/espaco-pets/daycare-social.webp',
         caption: 'Monitored Social Daycare',
+      },
+    ],
+  },
+  {
+    ...MOBILE_APPS[2],
+    name: 'Casa Ilimitada IBB — Pastoral App',
+    category: 'Mobile App · PWA · Firebase',
+    platformLabel: 'iOS · Android · Installable PWA',
+    installNote: 'Mobile cell-network management, territorial map, and AI Copilot on your phone',
+    screenBadge: 'CELL NETWORK · PWA',
+    shortDescription:
+      'Installable mobile PWA empowering leaders to oversee 13 Pioneer Homes, log live meetings, explore the territorial map, and share invite cards right from an iPhone.',
+    description:
+      'Mobile-first edition of Casa Ilimitada IBB built with React 19, TypeScript, Firebase/Firestore, and Google Maps so pastors and leaders can manage cell groups, attendance, discipleship, and announcements on the go.',
+    objective:
+      'Put full cell-network oversight and people care into leaders’ hands with rapid mobile navigation and real-time cloud sync.',
+    problemSolved:
+      'Enable instant meeting logging, invite card sharing, and territorial lookups right during in-person group gatherings.',
+    solution:
+      'Mobile-first 5-tab bottom navigation (Dashboard, Homes, People, Map, More), Firebase/Firestore sync, and Gemini AI Pastoral Copilot.',
+    contribution:
+      'Mobile PWA architecture, bottom tab navigation, live meeting & discipleship modals, and Firestore integration.',
+    features: [
+      'Thumb-friendly 5-tab mobile navigation: Dashboard, Homes, People, Map, and More',
+      'Live Meeting logging, Decision Cards, and shareable Invite Cards',
+      'Pastoral AI Copilot and real-time overview of 13 Pioneer Homes',
+      'Installable mobile PWA with Firebase cloud sync',
+    ],
+    gallery: [
+      {
+        src: '/projects/previews/casa-ilimitada-mobile.webp',
+        caption: 'Casa Ilimitada IBB — Mobile App on iPhone 18',
+      },
+      {
+        src: '/projects/previews/casa-ilimitada-page.webp',
+        caption: 'Casa Ilimitada IBB — Desktop Dashboard',
+      },
+    ],
+  },
+  {
+    ...MOBILE_APPS[3],
+    name: 'Atmosia Mobile — Weather & AI Alerts',
+    category: 'Mobile App · Meteorology · AI',
+    platformLabel: 'iOS · Android · Mobile Companion',
+    installNote: 'Dedicated mobile interface with geolocation, forecasts, and AI hazard alerts',
+    screenBadge: 'SENTINEL · LIVE WEATHER',
+    shortDescription:
+      'Real-time mobile weather app with hourly/weekly forecasts, atmospheric metrics, geolocation, and an AI-powered natural hazard alert center.',
+    description:
+      'Mobile companion interface for Atmosia Climate Sentinel engineered specifically for smartphones, offering rapid temperature checks, storm/risk alerts, and atmospheric forecasts anywhere.',
+    objective:
+      'Deliver a fast, intuitive pocket climate sentinel for instant weather checks and preventive hazard alerts.',
+    problemSolved:
+      'Distill dense meteorological telemetry and severe alerts into a clean, glanceable vertical smartphone interface.',
+    solution:
+      'Dedicated mobile React 19 + TypeScript + Tailwind CSS suite integrated with browser Geolocation and Gemini AI climate insights.',
+    contribution:
+      'Full mobile companion UI, atmospheric telemetry cards, and natural hazard alert center.',
+    features: [
+      'Dedicated mobile UI with instant temperature and weather readability',
+      'Natural hazard alerts and predictive safety guidance powered by AI',
+      'Hourly & weekly forecasts plus humidity, wind, UV, and pressure metrics',
+      'Automatic Geolocation detection for local climate monitoring',
+    ],
+    gallery: [
+      {
+        src: '/projects/previews/atmosia-mobile.webp',
+        caption: 'Atmosia Mobile — Live Screen on iPhone 18 Pro',
+      },
+      {
+        src: '/projects/previews/atmosia-page.webp',
+        caption: 'Atmosia Sentinel — Desktop Console',
       },
     ],
   },

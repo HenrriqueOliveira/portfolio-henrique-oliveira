@@ -237,7 +237,7 @@ export function ProjectsGallerySection({
               const translateZ = isCenter ? 75 : isBackOrbital ? -340 : -155;
               const rotateY = isBackOrbital ? 0 : offset * -24;
               const scale = isCenter ? 1 : isBackOrbital ? 0.72 : 0.85;
-              const opacity = isCenter ? 1 : isBackOrbital ? 0.14 : 0.6;
+              const opacity = isCenter ? 1 : absOffset === 1 ? 0.6 : absOffset === 2 ? 0.12 : 0;
 
               return (
                 <article

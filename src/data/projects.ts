@@ -483,6 +483,410 @@ export const PROJECTS: ProjectItem[] = [
       },
     ],
   },
+  {
+    id: 'encanto-festas',
+    name: 'Encanto Festas — Eventos de Luxo',
+    category: 'Full Stack · React · Stripe · Supabase',
+    shortDescription:
+      'Plataforma editorial de design de eventos de luxo com construtor interativo de experiências, galeria curada, checkout de consultoria via Stripe, Supabase e concierge com IA.',
+    description:
+      'Aplicação web sofisticada para design de eventos de alto padrão com estética editorial minimalista (Playfair Display e Montserrat), construtor interativo de eventos, modal de agendamento/checkout integrado ao Stripe e Supabase, além de widget de concierge inteligente.',
+    objective:
+      'Elevar a presença digital de uma marca de eventos de luxo, conduzindo visitantes da inspiração visual até o agendamento pago de consultoria personalizada.',
+    problemSolved:
+      'Transformar orçamentos manuais em uma experiência digital imersiva com personalização de evento, prova social, galeria curada e fluxo de consultoria online.',
+    solution:
+      'Arquitetura em React 19, TypeScript, Tailwind CSS e Motion com seções editoriais fluidas, construtor interativo (EventBuilderSection), modal de checkout Stripe, camada Supabase e assistente concierge via Gemini API.',
+    contribution:
+      'Desenvolvimento completo da interface editorial, construtor interativo de eventos, modal de consultoria/checkout, galeria e widget concierge.',
+    features: [
+      'Construtor interativo de eventos (Event Builder) para personalização sob medida',
+      'Fluxo de agendamento de consultoria com integração Stripe e Supabase',
+      'Widget de Concierge inteligente integrado à Gemini API',
+      'Direção de arte editorial com Playfair Display, animações Motion e galeria curada',
+    ],
+    technologies: ['React 19', 'TypeScript', 'Tailwind CSS', 'Motion', 'Stripe', 'Supabase', 'Gemini AI'],
+    mainImage: '/projects/previews/encanto-festas-page.webp',
+    pagePreviewImage: '/projects/previews/encanto-festas-page.webp',
+    deviceType: 'web',
+    imageFit: 'cover',
+    gallery: [
+      {
+        src: '/projects/previews/encanto-festas-page.webp',
+        caption: 'Encanto Festas — Experiência Editorial & Hero de Luxo',
+      },
+    ],
+    liveUrl: '/demos/encanto-festas/index.html',
+    allowIframe: true,
+    githubUrl: null,
+    model3dUrl: null,
+    images360: [],
+    status: 'Demo Ao Vivo',
+    previewVariant: 'landing',
+    explodedLayers: [
+      {
+        id: 'encanto-browser',
+        label: 'Viewport Editorial SPA',
+        category: 'Navegador',
+        summary: 'Documento single-page com rolagem suave, paleta creme/dourada e tipografia serifada.',
+        techNote: 'React 19 · Vite · Smooth Scroll',
+        zIndexOffset: 0,
+      },
+      {
+        id: 'encanto-header',
+        label: 'Navbar Minimalista',
+        category: 'Cabeçalho',
+        summary: 'Identidade Encanto Festas combinada a atalhos discretos para experiências e consultoria.',
+        techNote: 'Navbar.tsx · Glass Header',
+        zIndexOffset: 1,
+      },
+      {
+        id: 'encanto-menu',
+        label: 'Navegação de Seções Curadas',
+        category: 'Menu',
+        summary: 'Acesso direto a Sobre, Experiências, Event Builder, Galeria e Depoimentos.',
+        techNote: 'Anchor Navigation · Responsive',
+        zIndexOffset: 2,
+      },
+      {
+        id: 'encanto-sections',
+        label: 'Hero, Sobre & Experiências',
+        category: 'Seções',
+        summary: 'Seções narrativas com animações suaves Motion apresentando a assinatura estética.',
+        techNote: 'Motion · Editorial Storytelling',
+        zIndexOffset: 3,
+      },
+      {
+        id: 'encanto-cards',
+        label: 'Galeria Curada & Depoimentos',
+        category: 'Cards',
+        summary: 'Composições fotográficas de eventos e relatos de clientes em grid responsivo.',
+        techNote: 'GallerySection · Testimonials',
+        zIndexOffset: 4,
+      },
+      {
+        id: 'encanto-components',
+        label: 'Event Builder & Checkout Stripe',
+        category: 'Componentes',
+        summary: 'Simulador interativo de evento e modal de checkout de consultoria conectado a Stripe/Supabase.',
+        techNote: 'EventBuilder · ConsultationCheckout',
+        zIndexOffset: 5,
+      },
+      {
+        id: 'encanto-elements',
+        label: 'Concierge IA & Microinterações',
+        category: 'Elementos de interface',
+        summary: 'Widget flutuante de concierge com IA, botões dourados e feedback visual.',
+        techNote: 'ConciergeWidget · Gemini API',
+        zIndexOffset: 6,
+      },
+    ],
+  },
+  {
+    id: 'lilac-ecommerce',
+    name: 'LILAC — E-commerce de Moda',
+    category: 'Front-end · E-commerce · UI',
+    shortDescription:
+      'Vitrine de e-commerce de moda com catálogo dinâmico via JSON, filtros por categoria persistentes via URLSearchParams, busca instantânea e sacola salva em LocalStorage.',
+    description:
+      'Aplicação de e-commerce de moda contemporânea estruturada com arquitetura modular, vitrine alimentada por JSON, navegação por categorias sincronizada com a URL (deep-linking de filtros), busca em tempo real e gaveta de sacola persistida no navegador.',
+    objective:
+      'Criar uma loja virtual rápida, elegante e modular demonstrando domínio de manipulação de estado, filtros por URL e persistência no front-end.',
+    problemSolved:
+      'Entregar uma vitrine filtrável e compartilhável por URL sem necessidade de backend complexo, preservando os itens escolhidos na sacola entre visitas.',
+    solution:
+      'Catálogo JSON desacoplado (produtos, lançamentos e categorias), filtros via URLSearchParams, busca em tempo real e carrinho interativo com LocalStorage e design responsivo Mobile First.',
+    contribution:
+      'Desenvolvimento do layout editorial LILAC, catálogo JSON, sistema de filtros sincronizados na URL, carrinho lateral interativo e otimização de assets em WebP.',
+    features: [
+      'Vitrine dinâmica alimentada por arquivos JSON (Destaques, Lançamentos e Categorias)',
+      'Filtros por categoria persistentes na URL (URLSearchParams) e busca instantânea',
+      'Sacola lateral interativa com soma automática e persistência via LocalStorage',
+      'Layout responsivo Mobile First com identidade minimalista roxo/lilás',
+    ],
+    technologies: ['JavaScript ES6+', 'HTML5', 'CSS3', 'Tailwind CSS', 'Vite', 'LocalStorage'],
+    mainImage: '/projects/previews/lilac-page.webp',
+    pagePreviewImage: '/projects/previews/lilac-page.webp',
+    deviceType: 'web',
+    imageFit: 'cover',
+    gallery: [
+      {
+        src: '/projects/previews/lilac-page.webp',
+        caption: 'LILAC — Vitrine de Moda & Coleção em Destaque',
+      },
+    ],
+    liveUrl: '/demos/lilac/index.html',
+    allowIframe: true,
+    githubUrl: null,
+    model3dUrl: null,
+    images360: [],
+    status: 'Demo Ao Vivo',
+    previewVariant: 'landing',
+    explodedLayers: [
+      {
+        id: 'lilac-browser',
+        label: 'Vitrine E-commerce Responsiva',
+        category: 'Navegador',
+        summary: 'Página de loja virtual com URL amigável sincronizada com os filtros ativos.',
+        techNote: 'URLSearchParams · Mobile First',
+        zIndexOffset: 0,
+      },
+      {
+        id: 'lilac-header',
+        label: 'TopBar & Cabeçalho Sticky',
+        category: 'Cabeçalho',
+        summary: 'Faixa promocional, marca LILAC, campo de busca e contador dinâmico da sacola.',
+        techNote: 'Sticky Header · Cart Badge',
+        zIndexOffset: 1,
+      },
+      {
+        id: 'lilac-menu',
+        label: 'Filtros de Categoria',
+        category: 'Menu',
+        summary: 'Pílulas clicáveis para Todos, Óculos, Bolsas, Calçados e Roupas sincronizadas na URL.',
+        techNote: 'Dynamic Filter Pills',
+        zIndexOffset: 2,
+      },
+      {
+        id: 'lilac-sections',
+        label: 'Banner Coleção & Benefícios',
+        category: 'Seções',
+        summary: 'Hero fotográfico de moda seguido por faixa de vantagens (frete, parcelamento, segurança).',
+        techNote: 'Hero Banner · Editorial Layout',
+        zIndexOffset: 3,
+      },
+      {
+        id: 'lilac-cards',
+        label: 'Grid de Produtos & Categorias',
+        category: 'Cards',
+        summary: 'Cartões de produto com selo de desconto, avaliação por estrelas e preço promocional.',
+        techNote: 'JSON Driven Catalog · WebP',
+        zIndexOffset: 4,
+      },
+      {
+        id: 'lilac-components',
+        label: 'Gaveta da Sacola (LocalStorage)',
+        category: 'Componentes',
+        summary: 'Drawer lateral de carrinho com atualização em tempo real e persistência local.',
+        techNote: 'LocalStorage Cart · Drawer UI',
+        zIndexOffset: 5,
+      },
+      {
+        id: 'lilac-elements',
+        label: 'CTAs de Compra & Badges',
+        category: 'Elementos de interface',
+        summary: 'Botões Adicionar à Sacola, badges de desconto (-20%) e campo de busca.',
+        techNote: 'Conversion UI · Microinterações',
+        zIndexOffset: 6,
+      },
+    ],
+  },
+  {
+    id: 'casa-ilimitada-ibb',
+    name: 'Casa Ilimitada IBB — Gestão & Células',
+    category: 'Full Stack · PWA · Firebase',
+    shortDescription:
+      'Plataforma completa de gestão pastoral e rede de células (13 Casas Pioneiras) com dashboard em tempo real, mapa territorial, trilha de discipulado, reuniões ao vivo e copiloto pastoral com IA.',
+    description:
+      'Aplicação Full Stack PWA desenvolvida com React 19, TypeScript, Tailwind CSS, Firebase/Firestore e Google Maps API para gerenciar uma rede de células e pequenos grupos, com controle de presença, mural oficial, cartões de convite, metas com IA e acesso por equipe.',
+    objective:
+      'Centralizar o acompanhamento pastoral, a saúde das 13 Casas Pioneiras e a expansão territorial em um sistema acessível no computador e instalável no celular.',
+    problemSolved:
+      'Substituir planilhas dispersas e relatórios manuais por um painel unificado em tempo real com mapa territorial, controle de pessoas, discipulado e relatórios automatizados.',
+    solution:
+      'Arquitetura React 19 + TypeScript + Vite PWA integrada ao Firebase/Firestore com regras de segurança dedicadas, Google Maps para visualização territorial, geração de cartões/PDFs (jsPDF) e copiloto pastoral com IA.',
+    contribution:
+      'Desenvolvimento completo das abas Dashboard, Casas, Pessoas, Mapa e Mais, modais operacionais (Reunião ao Vivo, Trilha de Discipulado, Convites, Copiloto IA) e arquitetura PWA/Firestore.',
+    features: [
+      'Dashboard pastoral em tempo real com acompanhamento das 13 Casas Pioneiras',
+      'Mapa territorial interativo, gestão de pessoas e trilha de discipulado',
+      'Modais de Reunião ao Vivo, Cartão de Decisão, Convites e Copiloto Pastoral com IA',
+      'Suporte PWA instalável com sincronização Firebase/Firestore e temas Claro/Escuro',
+    ],
+    technologies: ['React 19', 'TypeScript', 'Tailwind CSS', 'Firebase / Firestore', 'Google Maps', 'PWA', 'Gemini AI'],
+    mainImage: '/projects/previews/casa-ilimitada-page.webp',
+    pagePreviewImage: '/projects/previews/casa-ilimitada-page.webp',
+    deviceType: 'web',
+    imageFit: 'cover',
+    gallery: [
+      {
+        src: '/projects/previews/casa-ilimitada-page.webp',
+        caption: 'Casa Ilimitada IBB — Painel Principal & Gestão Pastoral',
+      },
+      {
+        src: '/projects/previews/casa-ilimitada-mobile.webp',
+        caption: 'Casa Ilimitada IBB — Experiência Mobile PWA',
+      },
+    ],
+    liveUrl: '/demos/casa-ilimitada/index.html',
+    allowIframe: true,
+    githubUrl: null,
+    model3dUrl: null,
+    images360: [],
+    status: 'Demo Ao Vivo',
+    previewVariant: 'dashboard',
+    explodedLayers: [
+      {
+        id: 'casa-browser',
+        label: 'Aplicação PWA Instalável',
+        category: 'Navegador',
+        summary: 'Shell responsivo com manifesto web e temas Claro/Escuro para desktop e celular.',
+        techNote: 'Vite PWA · React 19',
+        zIndexOffset: 0,
+      },
+      {
+        id: 'casa-header',
+        label: 'Identidade IBB & Acesso Rápido',
+        category: 'Cabeçalho',
+        summary: 'Emblema Casa Ilimitada, status de nuvem e atalhos para ações pastorais.',
+        techNote: 'Brand Emblem · Cloud Status',
+        zIndexOffset: 1,
+      },
+      {
+        id: 'casa-menu',
+        label: 'Navegação em 5 Módulos',
+        category: 'Menu',
+        summary: 'Alternância imediata entre Dashboard, Casas, Pessoas, Mapa Territorial e Mais.',
+        techNote: 'Multi-Tab Architecture',
+        zIndexOffset: 2,
+      },
+      {
+        id: 'casa-sections',
+        label: 'Dashboard & Mapa Territorial',
+        category: 'Seções',
+        summary: 'Visão consolidada da rede de células, mural oficial e distribuição geográfica.',
+        techNote: 'DashboardTab · MapaTab',
+        zIndexOffset: 3,
+      },
+      {
+        id: 'casa-cards',
+        label: 'Cards das 13 Casas & Pessoas',
+        category: 'Cards',
+        summary: 'Indicadores de frequência, liderança, discipulado e convites compartilháveis.',
+        techNote: 'CasasTab · PessoasTab',
+        zIndexOffset: 4,
+      },
+      {
+        id: 'casa-components',
+        label: 'Modais Operacionais & Copiloto IA',
+        category: 'Componentes',
+        summary: 'Reunião ao Vivo, Trilha de Discipulado, Metas com IA e Copiloto Pastoral.',
+        techNote: 'PastoralAICopilot · Firestore',
+        zIndexOffset: 5,
+      },
+      {
+        id: 'casa-elements',
+        label: 'Ações Rápidas, Convites & PDF',
+        category: 'Elementos de interface',
+        summary: 'Exportação de relatórios, geração de cartões de convite e badges de equipe.',
+        techNote: 'jsPDF · html2canvas · Auth',
+        zIndexOffset: 6,
+      },
+    ],
+  },
+  {
+    id: 'atmosia-climate-sentinel',
+    name: 'Atmosia — Climate Sentinel (Clima & IA)',
+    category: 'Full Stack · Meteorologia · IA',
+    shortDescription:
+      'Plataforma profissional de monitoramento meteorológico em tempo real, previsão climática avançada, alertas de riscos naturais e interface dedicada para desktop e mobile.',
+    description:
+      'Sistema de inteligência climática (Atmosia Sentinel) construído em React 19, TypeScript e Tailwind CSS, combinando monitoramento em tempo real, índices atmosféricos, previsão horária/semanal, análise preditiva com IA e modo dedicado para smartphone.',
+    objective:
+      'Entregar um painel meteorológico de alta densidade informacional com leitura imediata, visual futurista e centro de alertas para riscos climáticos.',
+    problemSolved:
+      'Reunir dados meteorológicos críticos, previsão estendida e alertas de segurança climática em uma interface clara que se adapta tanto a telas amplas quanto ao celular.',
+    solution:
+      'Arquitetura React 19 + TypeScript com layouts especializados para Desktop e Mobile (`components/desktop` e `components/mobile`), geolocalização e integração com IA preditiva (Gemini API).',
+    contribution:
+      'Desenvolvimento completo dos módulos Desktop e Mobile, painel de telemetria climática, centro de alertas e visualização de previsão.',
+    features: [
+      'Monitoramento meteorológico em tempo real com telemetria atmosférica detalhada',
+      'Centro de alertas de riscos naturais e recomendações com IA preditiva',
+      'Arquitetura dupla otimizada com interfaces dedicadas para Desktop e Mobile',
+      'Suporte a geolocalização e visualização clara de previsões horárias e semanais',
+    ],
+    technologies: ['React 19', 'TypeScript', 'Tailwind CSS', 'Vite', 'Geolocation API', 'Gemini AI'],
+    mainImage: '/projects/previews/atmosia-page.webp',
+    pagePreviewImage: '/projects/previews/atmosia-page.webp',
+    deviceType: 'web',
+    imageFit: 'cover',
+    gallery: [
+      {
+        src: '/projects/previews/atmosia-page.webp',
+        caption: 'Atmosia Sentinel — Painel Climático Desktop',
+      },
+      {
+        src: '/projects/previews/atmosia-mobile.webp',
+        caption: 'Atmosia — Interface Companion Mobile',
+      },
+    ],
+    liveUrl: '/demos/atmosia/index.html',
+    allowIframe: true,
+    githubUrl: null,
+    model3dUrl: null,
+    images360: [],
+    status: 'Demo Ao Vivo',
+    previewVariant: 'dashboard',
+    explodedLayers: [
+      {
+        id: 'atmosia-browser',
+        label: 'Console Climático Responsivo',
+        category: 'Navegador',
+        summary: 'Shell adaptativo que alterna automaticamente entre estação Desktop e modo Mobile.',
+        techNote: 'React 19 · Adaptive Layout',
+        zIndexOffset: 0,
+      },
+      {
+        id: 'atmosia-header',
+        label: 'Barra Atmosia Sentinel & Localização',
+        category: 'Cabeçalho',
+        summary: 'Seletor de cidades, geolocalização e status em tempo real do monitoramento.',
+        techNote: 'Geolocation · City Selector',
+        zIndexOffset: 1,
+      },
+      {
+        id: 'atmosia-menu',
+        label: 'Navegação de Telemetria',
+        category: 'Menu',
+        summary: 'Acesso rápido às visões de clima atual, previsão estendida, radar e alertas.',
+        techNote: 'Desktop & Mobile Nav',
+        zIndexOffset: 2,
+      },
+      {
+        id: 'atmosia-sections',
+        label: 'Painel de Condições Atuais & Previsão',
+        category: 'Seções',
+        summary: 'Temperatura principal, sensação térmica, curvas horárias e tendência semanal.',
+        techNote: 'Weather Telemetry Grid',
+        zIndexOffset: 3,
+      },
+      {
+        id: 'atmosia-cards',
+        label: 'Cards de Índices Atmosféricos',
+        category: 'Cards',
+        summary: 'Umidade, vento, índice UV, visibilidade, pressão atmosférica e qualidade do ar.',
+        techNote: 'Metric Cards · Glass UI',
+        zIndexOffset: 4,
+      },
+      {
+        id: 'atmosia-components',
+        label: 'Motor de Alertas & IA Preditiva',
+        category: 'Componentes',
+        summary: 'Análise inteligente de riscos naturais e recomendações de segurança climática.',
+        techNote: 'Gemini AI · Risk Alerts',
+        zIndexOffset: 5,
+      },
+      {
+        id: 'atmosia-elements',
+        label: 'Badges de Risco & Controles Rápidos',
+        category: 'Elementos de interface',
+        summary: 'Indicadores visuais de severidade, botões de alerta e alternância de unidades.',
+        techNote: 'High-Contrast Alert UI',
+        zIndexOffset: 6,
+      },
+    ],
+  },
 ];
 
 export const PROJECTS_EN: ProjectItem[] = [
@@ -900,6 +1304,130 @@ export const PROJECTS_EN: ProjectItem[] = [
         summary: 'Live run controls, offline status indicator, PWA install trigger, and status alerts.',
         techNote: 'useOnlineStatus · usePWAInstall',
         zIndexOffset: 6,
+      },
+    ],
+  },
+  {
+    ...PROJECTS[4],
+    name: 'Encanto Festas — Luxury Event Design',
+    category: 'Full Stack · React · Stripe · Supabase',
+    shortDescription:
+      'Editorial luxury event design platform featuring an interactive Event Builder, curated gallery, Stripe & Supabase consultation checkout, and AI concierge widget.',
+    description:
+      'Refined web application for luxury event curation built with React 19, TypeScript, Tailwind CSS, and Motion. Combines editorial typography, an interactive Event Builder, Stripe/Supabase consultation checkout, and an AI-powered concierge assistant.',
+    objective:
+      'Elevate a luxury event brand online, guiding prospective clients from visual inspiration to booking paid bespoke consultations.',
+    problemSolved:
+      'Replace manual quote requests with an immersive digital showcase offering interactive event customization, curated galleries, and direct checkout.',
+    solution:
+      'React 19 + TypeScript + Motion architecture with editorial sections, interactive EventBuilderSection, Stripe consultation checkout modal, Supabase layer, and Gemini AI concierge widget.',
+    contribution:
+      'Full development of the editorial UI, interactive Event Builder, consultation checkout modal, curated gallery, and AI concierge widget.',
+    features: [
+      'Interactive Event Builder for bespoke luxury event customization',
+      'Consultation booking & checkout flow integrated with Stripe and Supabase',
+      'Floating AI Concierge widget powered by the Gemini API',
+      'Editorial art direction with Playfair Display, Motion animations, and curated gallery',
+    ],
+    gallery: [
+      {
+        src: '/projects/previews/encanto-festas-page.webp',
+        caption: 'Encanto Festas — Luxury Editorial Hero Experience',
+      },
+    ],
+  },
+  {
+    ...PROJECTS[5],
+    name: 'LILAC — Fashion E-commerce',
+    category: 'Front-end · E-commerce · UI',
+    shortDescription:
+      'Modern fashion storefront powered by dynamic JSON catalogs, URLSearchParams persistent category filters, live search, and LocalStorage shopping bag.',
+    description:
+      'Contemporary fashion e-commerce storefront designed with modular architecture, JSON-driven product catalogs, shareable URL-synced category filters, real-time search, and a persistent shopping bag drawer.',
+    objective:
+      'Deliver a fast, elegant storefront demonstrating clean front-end state management, URL-driven filtering, and client-side persistence.',
+    problemSolved:
+      'Provide shareable filtered product views and persistent cart state without heavyweight backend dependencies.',
+    solution:
+      'Decoupled JSON catalogs (featured, launches, categories), URLSearchParams filter routing, instant search, LocalStorage cart drawer, and WebP-optimized product media.',
+    contribution:
+      'Complete editorial LILAC UI, JSON catalog structure, URL filter synchronization, interactive cart drawer, and WebP asset optimization.',
+    features: [
+      'Dynamic storefront powered by JSON catalogs (Featured, Launches, and Categories)',
+      'URL-persisted category filters (URLSearchParams) and instant product search',
+      'Interactive slide-over shopping bag with live totals and LocalStorage persistence',
+      'Mobile-First responsive layout with minimalist lilac/violet brand direction',
+    ],
+    gallery: [
+      {
+        src: '/projects/previews/lilac-page.webp',
+        caption: 'LILAC — Fashion Storefront & Featured Collection',
+      },
+    ],
+  },
+  {
+    ...PROJECTS[6],
+    name: 'Casa Ilimitada IBB — Cell Network & Pastoral Ops',
+    category: 'Full Stack · PWA · Firebase',
+    shortDescription:
+      'Full-stack pastoral management & cell network platform (13 Pioneer Homes) with real-time dashboard, territorial map, discipleship trail, live meetings, and Pastoral AI Copilot.',
+    description:
+      'Installable Full Stack PWA built with React 19, TypeScript, Tailwind CSS, Firebase/Firestore, and Google Maps API to oversee a cell-group network with attendance tracking, official mural, invite cards, AI goals, and team permissions.',
+    objective:
+      'Unify pastoral oversight, tracking of 13 Pioneer Homes, and territorial outreach in a single responsive platform for desktop and mobile.',
+    problemSolved:
+      'Replace fragmented spreadsheets and manual reporting with a real-time cloud dashboard featuring territorial maps, people management, and automated insights.',
+    solution:
+      'React 19 + TypeScript + Vite PWA backed by Firebase/Firestore with custom security rules, Google Maps territorial view, jsPDF report/card generation, and a Gemini AI Pastoral Copilot.',
+    contribution:
+      'End-to-end development of Dashboard, Homes, People, Map, and More modules, operational modals (Live Meeting, Discipleship Trail, Invites, AI Copilot), and PWA/Firestore architecture.',
+    features: [
+      'Real-time pastoral dashboard tracking 13 Pioneer Homes and cell health',
+      'Interactive territorial map, people directory, and discipleship trail',
+      'Live Meeting, Decision Card, Invite Card, and Pastoral AI Copilot modals',
+      'Installable PWA with Firebase/Firestore cloud sync and Light/Dark themes',
+    ],
+    gallery: [
+      {
+        src: '/projects/previews/casa-ilimitada-page.webp',
+        caption: 'Casa Ilimitada IBB — Pastoral Management Dashboard',
+      },
+      {
+        src: '/projects/previews/casa-ilimitada-mobile.webp',
+        caption: 'Casa Ilimitada IBB — Mobile PWA Experience',
+      },
+    ],
+  },
+  {
+    ...PROJECTS[7],
+    name: 'Atmosia — Climate Sentinel (Weather & AI)',
+    category: 'Full Stack · Meteorology · AI',
+    shortDescription:
+      'Real-time weather monitoring & climate intelligence platform with advanced forecasts, natural hazard alerts, AI insights, and dedicated desktop & mobile interfaces.',
+    description:
+      'Climate intelligence console (Atmosia Sentinel) engineered with React 19, TypeScript, and Tailwind CSS, uniting real-time telemetry, atmospheric metrics, hourly/weekly forecasts, predictive AI analysis, and a dedicated mobile companion view.',
+    objective:
+      'Provide a high-clarity meteorological dashboard with rapid hazard readability, futuristic styling, and cross-device responsiveness.',
+    problemSolved:
+      'Consolidate live weather telemetry, extended forecasts, and severe weather alerts into one clean interface adapted for both desktop stations and phones.',
+    solution:
+      'React 19 + TypeScript architecture featuring dedicated Desktop and Mobile component suites, browser Geolocation, and Gemini AI predictive climate analysis.',
+    contribution:
+      'Full development of Desktop and Mobile interfaces, atmospheric telemetry dashboard, risk alert center, and forecast visualizations.',
+    features: [
+      'Real-time weather monitoring with detailed atmospheric telemetry cards',
+      'Natural hazard alert center and predictive safety guidance powered by AI',
+      'Dual-optimized architecture with dedicated Desktop and Mobile component layouts',
+      'Geolocation support and clear hourly & weekly forecast views',
+    ],
+    gallery: [
+      {
+        src: '/projects/previews/atmosia-page.webp',
+        caption: 'Atmosia Sentinel — Desktop Climate Console',
+      },
+      {
+        src: '/projects/previews/atmosia-mobile.webp',
+        caption: 'Atmosia — Mobile Companion Interface',
       },
     ],
   },
