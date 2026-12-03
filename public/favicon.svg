@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#252a36"/>
+      <stop offset="52%" stop-color="#12141b"/>
+      <stop offset="100%" stop-color="#08090d"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="10" y1="12" x2="54" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="35%" stop-color="#e5e7eb"/>
+      <stop offset="68%" stop-color="#9ca3af"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e5e7eb" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#66a8ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#777f8c" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)" stroke="url(#border)" stroke-width="2"/>
+  <rect x="4" y="4" width="56" height="56" rx="14" stroke="#f8fafc" stroke-opacity="0.08" stroke-width="1"/>
+  <text x="30" y="40" text-anchor="middle" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-weight="700" font-size="24" letter-spacing="1.5" fill="url(#chrome)">HO</text>
+  <circle cx="51" cy="51" r="4.5" fill="#66a8ff"/>
+  <circle cx="51" cy="51" r="7" fill="#66a8ff" fill-opacity="0.22"/>
+</svg>

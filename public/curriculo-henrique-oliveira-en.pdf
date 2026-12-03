@@ -1,0 +1,101 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 7363 >>
+stream
+0.040 0.050 0.080 rg 0.0 724.0 595.0 118.0 re f
+0.400 0.660 1.000 rg 0.0 721.0 595.0 3.0 re f
+BT /F2 17 Tf 0.970 0.980 0.990 rg 1 0 0 1 48.0 796.0 Tm (LUIZ HENRIQUE SILVA HORTA DE OLIVEIRA) Tj ET
+BT /F2 9.5 Tf 0.450 0.700 1.000 rg 1 0 0 1 48.0 776.0 Tm (FULL STACK WEB DEVELOPER  |  SYSTEMS ANALYSIS & DEVELOPMENT STUDENT) Tj ET
+BT /F1 8.8 Tf 0.820 0.850 0.900 rg 1 0 0 1 48.0 756.0 Tm (Rio de Janeiro, RJ, Brazil  |  +55 \(21\) 98318-9510  |  henriqueoliveira312@gmail.com) Tj ET
+BT /F1 8.8 Tf 0.720 0.760 0.820 rg 1 0 0 1 48.0 741.0 Tm (LinkedIn: linkedin.com/in/henrique-oliveira-041483207  |  GitHub: github.com/HenrriqueOliveira) Tj ET
+BT /F2 10.5 Tf 0.090 0.300 0.620 rg 1 0 0 1 48.0 696.0 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.800 0.840 0.900 RG 0.90 w 48.0 692.0 m 547.0 692.0 l S
+BT /F1 9.5 Tf 0.150 0.170 0.220 rg 1 0 0 1 48.0 678.0 Tm (Systems Analysis and Development student focused on Full Stack Web Development \(React,) Tj ET
+BT /F1 9.5 Tf 0.150 0.170 0.220 rg 1 0 0 1 48.0 664.5 Tm (Next.js, TypeScript, and JavaScript\). Professional with strong operational discipline,) Tj ET
+BT /F1 9.5 Tf 0.150 0.170 0.220 rg 1 0 0 1 48.0 651.0 Tm (organization, and structured problem-solving honed across 8 years in the Brazilian Army and) Tj ET
+BT /F1 9.5 Tf 0.150 0.170 0.220 rg 1 0 0 1 48.0 637.5 Tm (high-accuracy logistics operations. Seeking an Internship or Junior Web Developer role to) Tj ET
+BT /F1 9.5 Tf 0.150 0.170 0.220 rg 1 0 0 1 48.0 624.0 Tm (build reliable, modern digital products.) Tj ET
+BT /F2 10.5 Tf 0.090 0.300 0.620 rg 1 0 0 1 48.0 602.5 Tm (TECHNICAL SKILLS) Tj ET
+0.800 0.840 0.900 RG 0.90 w 48.0 598.5 m 547.0 598.5 l S
+BT /F2 9.3 Tf 0.100 0.120 0.170 rg 1 0 0 1 48.0 584.5 Tm (Front-end & UI:) Tj ET
+BT /F1 9.2 Tf 0.180 0.210 0.260 rg 1 0 0 1 150.0 584.5 Tm (HTML5, CSS3, JavaScript \(ESNext, DOM, Ajax\), TypeScript, React, Next.js,) Tj ET
+BT /F1 9.2 Tf 0.180 0.210 0.260 rg 1 0 0 1 150.0 572.0 Tm (Vue.js / Vuetify, Tailwind CSS, Bootstrap, jQuery, Gulp, Webpack) Tj ET
+BT /F2 9.3 Tf 0.100 0.120 0.170 rg 1 0 0 1 48.0 555.5 Tm (Back-end & Cloud:) Tj ET
+BT /F1 9.2 Tf 0.180 0.210 0.260 rg 1 0 0 1 150.0 555.5 Tm (Node.js, Express.js, MySQL, MongoDB, Firebase / Firestore, REST APIs,) Tj ET
+BT /F1 9.2 Tf 0.180 0.210 0.260 rg 1 0 0 1 150.0 543.0 Tm (Electron.js, AWS) Tj ET
+BT /F2 9.3 Tf 0.100 0.120 0.170 rg 1 0 0 1 48.0 526.5 Tm (Tools & Practices:) Tj ET
+BT /F1 9.2 Tf 0.180 0.210 0.260 rg 1 0 0 1 150.0 526.5 Tm (Git, GitHub, VS Code, Agile Methodologies, Responsive Design, Progressive) Tj ET
+BT /F1 9.2 Tf 0.180 0.210 0.260 rg 1 0 0 1 150.0 514.0 Tm (Web Apps \(PWA\)) Tj ET
+BT /F2 10.5 Tf 0.090 0.300 0.620 rg 1 0 0 1 48.0 489.5 Tm (FEATURED WEB & MOBILE PROJECTS) Tj ET
+0.800 0.840 0.900 RG 0.90 w 48.0 485.5 m 547.0 485.5 l S
+BT /F2 9.6 Tf 0.080 0.100 0.150 rg 1 0 0 1 48.0 471.5 Tm (RUNFLOW \(Lumina Health\) - Running & Performance PWA) Tj ET
+BT /F1 8.4 Tf 0.160 0.360 0.650 rg 1 0 0 1 48.0 460.0 Tm (Stack: React 19, TypeScript, Vite, Tailwind CSS, Firebase/Firestore, Google Maps API, PWA) Tj ET
+BT /F1 9.0 Tf 0.200 0.230 0.280 rg 1 0 0 1 48.0 448.5 Tm (Installable running ecosystem with live GPS tracking, GPX import/export, training plans,) Tj ET
+BT /F1 9.0 Tf 0.200 0.230 0.280 rg 1 0 0 1 48.0 436.5 Tm (segments, shoe mileage tracker, and offline mode.) Tj ET
+BT /F2 9.6 Tf 0.080 0.100 0.150 rg 1 0 0 1 48.0 419.5 Tm (Espaco Pets - Botanical Spa & Online Booking Platform) Tj ET
+BT /F1 8.4 Tf 0.160 0.360 0.650 rg 1 0 0 1 48.0 408.0 Tm (Stack: React, Vite, React Router, Framer Motion, Supabase, CSS3) Tj ET
+BT /F1 9.0 Tf 0.200 0.230 0.280 rg 1 0 0 1 48.0 396.5 Tm (Multi-page responsive SPA \(7 routes\) featuring animated transitions, online pet service booking,) Tj ET
+BT /F1 9.0 Tf 0.200 0.230 0.280 rg 1 0 0 1 48.0 384.5 Tm (login, payment, and confirmation flow.) Tj ET
+BT /F2 9.6 Tf 0.080 0.100 0.150 rg 1 0 0 1 48.0 367.5 Tm (Food - Culinary Delivery Landing Page) Tj ET
+BT /F1 8.4 Tf 0.160 0.360 0.650 rg 1 0 0 1 48.0 356.0 Tm (Stack: HTML5, CSS3, JavaScript, jQuery, ScrollReveal, Font Awesome) Tj ET
+BT /F1 9.0 Tf 0.200 0.230 0.280 rg 1 0 0 1 48.0 344.5 Tm (Responsive restaurant landing page with Light/Dark Mode switcher, ScrollSpy menu, testimonials,) Tj ET
+BT /F1 9.0 Tf 0.200 0.230 0.280 rg 1 0 0 1 48.0 332.5 Tm (payment panel, and scroll reveal animations.) Tj ET
+BT /F2 9.6 Tf 0.080 0.100 0.150 rg 1 0 0 1 48.0 315.5 Tm (Apple Launch - Interactive Hardware Showcase) Tj ET
+BT /F1 8.4 Tf 0.160 0.360 0.650 rg 1 0 0 1 48.0 304.0 Tm (Stack: HTML5, CSS3, Vanilla JavaScript, CSS Animations) Tj ET
+BT /F1 9.0 Tf 0.200 0.230 0.280 rg 1 0 0 1 48.0 292.5 Tm (Futuristic product launch carousel showcasing Apple Watch Series 10, AirPods Max, and Vision Pro) Tj ET
+BT /F1 9.0 Tf 0.200 0.230 0.280 rg 1 0 0 1 48.0 280.5 Tm (with synchronized controls and smart autoplay.) Tj ET
+BT /F2 10.5 Tf 0.090 0.300 0.620 rg 1 0 0 1 48.0 259.5 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.800 0.840 0.900 RG 0.90 w 48.0 255.5 m 547.0 255.5 l S
+BT /F2 9.7 Tf 0.080 0.100 0.150 rg 1 0 0 1 48.0 241.5 Tm (Shipping & Dispatch Assistant  -  Inplasse) Tj ET
+BT /F1 8.8 Tf 0.350 0.400 0.480 rg 1 0 0 1 439.0 241.5 Tm (Sep 2021 - May 2024) Tj ET
+BT /F1 9.0 Tf 0.180 0.210 0.260 rg 1 0 0 1 56.0 228.5 Tm (- Managed order assembly, strict invoice verification, and dispatch routines ensuring) Tj ET
+BT /F1 9.0 Tf 0.180 0.210 0.260 rg 1 0 0 1 56.0 216.3 Tm (  on-time, accurate deliveries.) Tj ET
+BT /F1 9.0 Tf 0.180 0.210 0.260 rg 1 0 0 1 56.0 204.1 Tm (- Maintained inventory organization and reconciliation between physical stock and the) Tj ET
+BT /F1 9.0 Tf 0.180 0.210 0.260 rg 1 0 0 1 56.0 191.9 Tm (  logistics system.) Tj ET
+BT /F2 9.7 Tf 0.080 0.100 0.150 rg 1 0 0 1 48.0 174.7 Tm (Soldier  -  Brazilian Army \(Exercito Brasileiro\)) Tj ET
+BT /F1 8.8 Tf 0.350 0.400 0.480 rg 1 0 0 1 439.0 174.7 Tm (Feb 2013 - Feb 2021) Tj ET
+BT /F1 9.0 Tf 0.180 0.210 0.260 rg 1 0 0 1 56.0 161.7 Tm (- Performed inbound warehouse material inspections, invoice compliance verification, and) Tj ET
+BT /F1 9.0 Tf 0.180 0.210 0.260 rg 1 0 0 1 56.0 149.5 Tm (  procurement documentation control.) Tj ET
+BT /F1 9.0 Tf 0.180 0.210 0.260 rg 1 0 0 1 56.0 137.3 Tm (- Demonstrated strong discipline, teamwork, operational leadership, and reliable execution) Tj ET
+BT /F1 9.0 Tf 0.180 0.210 0.260 rg 1 0 0 1 56.0 125.1 Tm (  under tight deadlines.) Tj ET
+BT /F2 10.5 Tf 0.090 0.300 0.620 rg 1 0 0 1 48.0 103.9 Tm (EDUCATION & CERTIFICATIONS) Tj ET
+0.800 0.840 0.900 RG 0.90 w 48.0 99.9 m 547.0 99.9 l S
+BT /F2 9.6 Tf 0.080 0.100 0.150 rg 1 0 0 1 48.0 85.9 Tm (Associate Degree in Systems Analysis and Development) Tj ET
+BT /F1 8.8 Tf 0.350 0.400 0.480 rg 1 0 0 1 432.0 85.9 Tm (Feb 2026 \(In Progress\)) Tj ET
+BT /F1 9.0 Tf 0.240 0.280 0.340 rg 1 0 0 1 48.0 73.4 Tm (Universidade Veiga de Almeida - Nilopolis, RJ, Brazil) Tj ET
+BT /F1 8.9 Tf 0.180 0.210 0.260 rg 1 0 0 1 56.0 57.4 Tm (- Complete Full Stack Web Development \(HTML, CSS, JS, TS, React & Next.js\) - Udemy) Tj ET
+BT /F1 8.9 Tf 0.180 0.210 0.260 rg 1 0 0 1 56.0 45.2 Tm (- Modern Web Development with JavaScript + Projects - Udemy) Tj ET
+BT /F1 8.9 Tf 0.180 0.210 0.260 rg 1 0 0 1 56.0 33.0 Tm (- Web Development with Artificial Intelligence - Udemy) Tj ET
+BT /F1 8.9 Tf 0.180 0.210 0.260 rg 1 0 0 1 56.0 20.8 Tm (- Web Development - FAETEC Marechal Hermes, RJ \(Jul 2023 - Dec 2023\)) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000354 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+7870
+%%EOF
