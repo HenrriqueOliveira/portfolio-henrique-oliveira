@@ -2,6 +2,7 @@ node_modules
 dist
 .vercel
 *.tsbuildinfo
+*.mp4
 .DS_Store
 *.local
 .env

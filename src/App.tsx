@@ -1,8 +1,14 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react';
 import { Analytics } from '@vercel/analytics/react';
 import { AboutSection } from './components/about/AboutSection';
 import { MobileAppsSection } from './components/apps/MobileAppsSection';
 import { BackToTopButton } from './components/BackToTopButton';
+
+const DemoTourController = lazy(() =>
+  import('./components/DemoTourController').then((m) => ({
+    default: m.DemoTourController,
+  }))
+);
 import { ContactSection } from './components/contact/ContactSection';
 import { CinematicIntro } from './components/intro/CinematicIntro';
 import { Navbar } from './components/Navbar';
@@ -46,6 +52,10 @@ function PortfolioShell() {
   const [selectedProjectId, setSelectedProjectId] = useState<string | null>(null);
   const [modalInitialTab, setModalInitialTab] =
     useState<ProjectModalInitialTab>('overview');
+  const [isDemoMode] = useState(() => {
+    if (typeof window === 'undefined') return false;
+    return new URLSearchParams(window.location.search).get('demo') === '1';
+  });
 
   const allItems = useMemo(
     () => [...projects, ...mobileApps],
@@ -211,6 +221,13 @@ function PortfolioShell() {
         hidden={Boolean(selectedProject)}
         reducedMotion={caps.prefersReducedMotion}
       />
+
+      {/* Modo Diretor de Gravação ao Vivo (ativo somente com ?demo=1 na URL) */}
+      {isDemoMode && (
+        <Suspense fallback={null}>
+          <DemoTourController />
+        </Suspense>
+      )}
 
       {/* Vercel Web Analytics */}
       <Analytics />
