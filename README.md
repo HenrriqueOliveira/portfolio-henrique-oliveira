@@ -1,62 +1,84 @@
-# Portfólio — Luiz Henrique Silva Horta de Oliveira
+<div align="center">
+  <h1>Portfólio 3D — Henrique Oliveira</h1>
+  <p><strong>Desenvolvedor Web Full Stack · Estudante de Análise e Desenvolvimento de Sistemas (ADS)</strong></p>
+  <p>Experiência web <strong>Silver Futuristic</strong> em React, TypeScript, Tailwind CSS, Three.js, React Three Fiber e GSAP ScrollTrigger — reunindo <strong>8 projetos web</strong> e <strong>4 aplicativos mobile</strong> rodando ao vivo no navegador.</p>
 
-Experiência **Silver Futuristic** em React, TypeScript, Tailwind CSS, Three.js, React Three Fiber e GSAP ScrollTrigger — otimizada para máquinas com 8 GB de RAM.
+  <p>
+    <a href="https://portfolio-henrique-oliveira.vercel.app" target="_blank">
+      <img src="https://img.shields.io/badge/Acessar%20Ao%20Vivo-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar Ao Vivo" />
+    </a>
+    <a href="https://www.linkedin.com/in/henrique-oliveira-041483207/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://wa.me/5521983189510" target="_blank">
+      <img src="https://img.shields.io/badge/WhatsApp-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+    </a>
+  </p>
 
-- **LinkedIn:** https://www.linkedin.com/in/henrique-oliveira-041483207/
-- **GitHub:** https://github.com/HenrriqueOliveira
-- **Currículo PDF:** `public/curriculo-henrique-oliveira.pdf`
+  <a href="https://portfolio-henrique-oliveira.vercel.app" target="_blank">
+    <img src="./public/og-preview.png" alt="Preview do Portfólio 3D — Henrique Oliveira" width="100%" />
+  </a>
+</div>
 
-## Destaques Técnicos
-- **Favicon personalizado (`HO`) + Open Graph / Twitter Card** (`public/og-preview.png`) + Schema JSON-LD (`Person`).
-- **Bilíngue (PT-BR / EN)** com alternância instantânea na Intro e na Navbar.
-- **ScrollSpy + Barra de Progresso** no topo, **Selo de Disponibilidade** e atalho rápido para download do **CV (PDF)**.
-- **Deep Linking por projeto**: compartilhe links diretos como `#projeto=runflow-lumina-health` pelo botão *Copiar Link* no modal.
-- **Contato sem atrito**: envio real de formulário via FormSubmit (ou Web3Forms configurando `VITE_WEB3FORMS_ACCESS_KEY`) com fallback automático `mailto:` + botão direto de **WhatsApp**.
-- **Vercel Web Analytics** (`@vercel/analytics`) com eventos para cliques no CV, WhatsApp, projetos e envio de formulário.
-- **Imagens otimizadas em WebP** em `public/projects/` e `public/demos/projeto-apple/img/`.
+---
 
-## Rodar localmente
+## ✨ Destaques da Aplicação
 
-Use Node.js v20+ ou v22+:
+- **Intro 3D Interativa (WebGL):** Workstation 3D construída em **Three.js + React Three Fiber** com animação *Exploded View* e resposta ao movimento do cursor.
+- **Galeria 3D com 8 Projetos Reais Ao Vivo:** Cada card renderiza a aplicação real e abre o modal completo com **Exploded View real em 7 camadas** e **Visualização 360° em WebGL**.
+- **Vitrine Mobile (iPhone 18 Pro Titanium):** 4 aplicativos interativos (**RUNFLOW Mobile**, **Espaço Pets**, **Casa Ilimitada IBB** e **Atmosia Mobile**) executando ao vivo dentro do dispositivo com modo 360°.
+- **Experiência Bilíngue (PT-BR / EN):** Alternância instantânea em toda a interface, incluindo **Currículo PDF** em Português e em Inglês (ATS-friendly).
+- **Navegação & Conversão:** ScrollSpy com barra de progresso metálica, selo de disponibilidade (*Estágio / Dev Jr*), **Deep Linking** por projeto (`#projeto=<id>`), formulário real de contato e botão direto para WhatsApp.
+- **SEO, Performance & Analytics:** Open Graph, Twitter Card, JSON-LD (`Person`), assets otimizados em WebP e **Vercel Web Analytics** (`@vercel/analytics`).
+
+---
+
+## 🧩 Projetos em Destaque no Portfólio
+
+| # | Projeto | Categoria | Link Direto |
+| :-: | :--- | :--- | :---: |
+| 1 | **RUNFLOW (Lumina Health)** | Full Stack · PWA · Firebase · GPS | [Abrir Demo](https://portfolio-henrique-oliveira.vercel.app/#projeto=runflow-lumina-health) |
+| 2 | **Casa Ilimitada IBB** | Full Stack · PWA · Firebase · IA | [Abrir Demo](https://portfolio-henrique-oliveira.vercel.app/#projeto=casa-ilimitada-ibb) |
+| 3 | **Encanto Festas** | Full Stack · React · Stripe · Supabase | [Abrir Demo](https://portfolio-henrique-oliveira.vercel.app/#projeto=encanto-festas) |
+| 4 | **Atmosia — Climate Sentinel** | Full Stack · Clima & Alertas IA | [Abrir Demo](https://portfolio-henrique-oliveira.vercel.app/#projeto=atmosia-climate-sentinel) |
+| 5 | **Espaço Pets** | Full Stack · React · Framer Motion · Supabase | [Abrir Demo](https://portfolio-henrique-oliveira.vercel.app/#projeto=espaco-pets) |
+| 6 | **LILAC** | Front-end · E-commerce de Moda | [Abrir Demo](https://portfolio-henrique-oliveira.vercel.app/#projeto=lilac-ecommerce) |
+| 7 | **Lançamento Apple** | Front-end · Vitrine Interativa | [Abrir Demo](https://portfolio-henrique-oliveira.vercel.app/#projeto=projeto-apple) |
+| 8 | **Food** | Landing Page Gastronômica · Dark Mode | [Abrir Demo](https://portfolio-henrique-oliveira.vercel.app/#projeto=landing-page-food) |
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- **Core:** React 19, TypeScript, Vite
+- **Visual & 3D:** Tailwind CSS, Three.js, React Three Fiber, Drei, GSAP ScrollTrigger
+- **Analytics & Deploy:** Vercel (`@vercel/analytics`), Vercel Edge Hosting
+
+---
+
+## 💻 Executar Localmente
+
+Requisitos: **Node.js v20+** (recomendado v22).
 
 ```bash
+git clone https://github.com/HenrriqueOliveira/portfolio-henrique-oliveira.git
+cd portfolio-henrique-oliveira
 npm install
 npm run dev
 ```
 
-## Formulário de Contato (Opcional: Web3Forms)
+Build de produção:
 
-O formulário já envia diretamente via **FormSubmit** (na primeira mensagem recebida, basta clicar no link de ativação enviado para `henriqueoliveira312@gmail.com`). Se preferir usar **Web3Forms**, defina a variável de ambiente no painel da Vercel ou em `.env`:
-
-```env
-VITE_WEB3FORMS_ACCESS_KEY=sua_chave_aqui
-```
-
-## Publicação Online (Deploy Gratuito)
-
-O projeto já está configurado para **Vercel** (`vercel.json`), **Netlify** (`netlify.toml`) e **Firebase Hosting** (`firebase.json`).
-
-### 1. Subir para o GitHub
-```bash
-git init
-git add .
-git commit -m "feat: portfólio Silver Futuristic 3D - Henrique Oliveira"
-git branch -M main
-git remote add origin https://github.com/HenrriqueOliveira/portfolio-henrique-oliveira.git
-git push -u origin main
-```
-
-### 2. Deploy na Vercel (recomendado — ativa Vercel Analytics automaticamente)
-1. Acesse https://vercel.com e faça login com seu GitHub (`HenrriqueOliveira`).
-2. Clique em **Add New Project** → selecione `portfolio-henrique-oliveira` → clique em **Deploy**.
-3. No painel do projeto na Vercel, abra a aba **Analytics** e clique em **Enable** para visualizar visitas e eventos em tempo real.
-4. Ou via CLI: `npx vercel --prod`.
-
-### 3. Deploy na Netlify (alternativa gratuita)
-- Arraste a pasta `dist/` em https://app.netlify.com/drop ou conecte o repositório GitHub (`netlify.toml` já configurado).
-
-### 4. Deploy no Firebase Hosting (alternativa gratuita)
 ```bash
 npm run build
-npx firebase-tools deploy --only hosting
+npm run preview
 ```
+
+---
+
+## 📬 Contato
+
+- **Portfólio:** https://portfolio-henrique-oliveira.vercel.app
+- **LinkedIn:** https://www.linkedin.com/in/henrique-oliveira-041483207/
+- **E-mail:** henriqueoliveira312@gmail.com
+- **WhatsApp:** https://wa.me/5521983189510
